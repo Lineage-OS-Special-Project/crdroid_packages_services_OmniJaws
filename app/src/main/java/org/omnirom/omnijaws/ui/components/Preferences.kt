@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: crDroid Android Project
+ * SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
  * SPDX-License-Identifier: Apache-2.0
  */
 
@@ -90,7 +90,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toBitmap
-import com.android.crdroid.utils.IconTinterUtils
+import com.android.losp.utils.IconTinterUtils
 import org.omnirom.omnijaws.R
 
 private const val DISABLED_ALPHA = 0.38f
